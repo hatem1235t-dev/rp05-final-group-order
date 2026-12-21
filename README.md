@@ -14,7 +14,7 @@ Group Order Split helps students who share one online store order check that the
 
 ## How to add a change
 
-1. Open an issue for the change, then create your own branch from it, named after the task and your name (for example `tests-sara`).
+1. Open an issue for the change, then create your own branch from it, named after the task and your name (for example `tests-Fahad`).
 
 2. Commit your change with a clear message, push your branch and open a pull request that fills in the template.
 
@@ -22,4 +22,4 @@ Group Order Split helps students who share one online store order check that the
 
 ## Team
 
-Hatem: Product Owner, Software Developer, QA Tester and QA Engineer (working solo).
+Hamdan Hatem: Product Owner, Software Developer, QA Tester and QA Engineer (working solo).
